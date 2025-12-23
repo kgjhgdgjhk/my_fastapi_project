@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="/" class="logo">مشروعي</a>
+                <ul class="nav-menu">
+                    <li><a href="/"><i class="fas fa-home"></i> الرئيسية</a></li>
+                    <li><a href="/about"><i class="fas fa-info-circle"></i> عنا</a></li>
+                    <li><a href="/users"><i class="fas fa-users"></i> المستخدمين</a></li>
+                    <li><a href="/contact"><i class="fas fa-envelope"></i> اتصل بنا</a></li>
+                </ul>
+                <button class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>مرحباً بك في مشروع FastAPI</h1>
+                <p>هذا مشروع تجريبي يعمل على FastAPI مع واجهة HTML متجاوبة</p>
+                <div class="hero-buttons">
+                    <a href="/about" class="btn btn-primary">تعرف أكثر عنا</a>
+                    <a href="/contact" class="btn btn-secondary">اتصل بنا</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <h2 class="section-title">مميزات المشروع</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-bolt"></i>
+                        <h3>سريع وفعال</h3>
+                        <p>مبني على FastAPI الذي يتميز بالسرعة العالية</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>واجهة متجاوبة</h3>
+                        <p>يعمل على جميع الأجهزة والشاشات</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-server"></i>
+                        <h3>جاهز للنشر</h3>
+                        <p>يمكن نشره على Render.com أو أي خدمة استضافة</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-code"></i>
+                        <h3>مفتوح المصدر</h3>
+                        <p>يمكنك تطويره وتعديله حسب احتياجاتك</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="api-demo">
+            <div class="container">
+                <h2 class="section-title">تجربة API</h2>
+                <p>جرب API الخاص بالمشروع للحصول على بيانات المستخدمين:</p>
+                <button id="fetch-users" class="btn btn-primary">
+                    <i class="fas fa-users"></i> جلب بيانات المستخدمين
+                </button>
+                <div id="api-result" class="api-result"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2023 مشروع FastAPI. جميع الحقوق محفوظة.</p>
+            <p>تم الإنشاء باستخدام FastAPI و Python</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/static/js/script.js"></script>
+</body>
+</html>
